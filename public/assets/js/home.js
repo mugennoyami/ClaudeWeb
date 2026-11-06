@@ -90,7 +90,7 @@ function wireContactForm() {
       await api('/contact', { method: 'POST', body: payload });
       document.getElementById('contact-panel').innerHTML = `
         <div class="empty empty-solid">
-          <h3>Danke, deine Anfrage ist da!</h3>
+          <h3>Danke, deine Anfrage ist angekommen</h3>
           <p>Wir melden uns in der Regel innerhalb von 1–2 Werktagen unter <strong>${esc(payload.email)}</strong>.</p>
           <a class="btn btn-ghost" href="/shop">Zwischendurch im Shop stöbern</a>
         </div>`;

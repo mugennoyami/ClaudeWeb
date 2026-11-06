@@ -74,7 +74,7 @@ function render() {
   const stockMessage = !p.available
     ? `<p class="notice notice-warn">Gerade ausverkauft. <a href="/#kontakt">Schreib uns</a>, wenn du informiert werden möchtest.</p>`
     : p.low_stock
-      ? `<p class="notice notice-warn"><strong>Nur noch ${p.stock_left} auf Lager.</strong> Sichere dir jetzt deins.</p>`
+      ? `<p class="notice notice-warn"><strong>Nur noch ${p.stock_left} auf Lager.</strong></p>`
       : `<p class="stock stock-ok">${icon('check', 'icon icon-sm')} Auf Lager · ${esc(shop.delivery_time_text)}</p>`;
 
   const trackNote = p.legal === 'track'

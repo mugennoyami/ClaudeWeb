@@ -50,7 +50,7 @@ function render(order) {
         <section class="order-panel">
           <h2>Was passiert jetzt?</h2>
           <ol class="next-steps">
-            <li><strong>Überweisung</strong><br>${paid ? 'Erledigt – danke!' : 'Überweise den Betrag mit dem Verwendungszweck oben.'}</li>
+            <li><strong>Überweisung</strong><br>${paid ? 'Erledigt' : 'Überweise den Betrag mit dem Verwendungszweck oben.'}</li>
             <li><strong>Zahlungseingang</strong><br>Wir prüfen den Eingang und setzen die Bestellung in Bearbeitung.</li>
             <li><strong>Versand</strong><br>Wir melden uns unter deiner E-Mail-Adresse, sobald wir versenden.</li>
           </ol>

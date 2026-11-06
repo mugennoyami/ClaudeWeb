@@ -339,7 +339,7 @@ export function productCard(product) {
     product.discount_percent > 0 ? `<span class="chip chip-sale">−${product.discount_percent} %</span>` : '',
   ].join('');
   const addButton = product.available
-    ? `<button class="btn btn-primary btn-sm" type="button" data-add="${product.id}">In den Warenkorb</button>`
+    ? `<button class="btn btn-sm" type="button" data-add="${product.id}">In den Warenkorb</button>`
     : '<button class="btn btn-ghost btn-sm" type="button" disabled>Ausverkauft</button>';
 
   return `
